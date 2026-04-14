@@ -1,0 +1,9 @@
+kfp
+minio
+mlflow
+pandas
+s3fs
+boto3
+fsspec
+aiobotocore
+feast[redis]
