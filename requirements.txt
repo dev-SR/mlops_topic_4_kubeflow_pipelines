@@ -6,4 +6,9 @@ s3fs
 boto3
 fsspec
 aiobotocore
-feast[redis]
+feast[redis,aws]
+scikit-learn 
+pyarrow 
+fastapi
+uvicorn
+joblib
